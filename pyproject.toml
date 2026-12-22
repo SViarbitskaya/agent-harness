@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-harness"
+version = "0.1.0"
+description = "Turn task cards into plans with verifiable done checks, using a read-only Claude Code agent"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+agent-harness = "agent_harness.__main__:main"
+
+[tool.setuptools]
+packages = ["agent_harness"]
+
+[tool.setuptools.package-data]
+agent_harness = ["planner.md"]

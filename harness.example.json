@@ -1,0 +1,18 @@
+{
+  "tracker": "trello",
+  "board": "YOUR_BOARD_ID",
+  "lists": {
+    "inbox": "Inbox",
+    "to_plan": "To plan",
+    "planning": "Planning",
+    "needs_you": "Needs you",
+    "ready": "Ready to build",
+    "building": "Building",
+    "in_review": "In review",
+    "done": "Done"
+  },
+  "planner": {
+    "model": "sonnet",
+    "max_budget_usd": 2.0
+  }
+}
